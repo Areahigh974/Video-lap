@@ -1,0 +1,6 @@
+{
+  "name": "Area Hub",
+  "description": "A video streaming and downloading platform with video list, favorites, Google Authentication login, customizable ad configurations, and download controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

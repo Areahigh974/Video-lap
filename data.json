@@ -1,0 +1,128 @@
+{
+  "videos": [
+    {
+      "id": "vid-1",
+      "title": "young boy's love",
+      "streamwishId": "8u0f1e0m0z6p",
+      "views": "1.1M views",
+      "duration": "20min",
+      "resolution": "1080p",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?w=600&auto=format&fit=crop&q=60",
+      "category": "Romance",
+      "addedAt": "2026-07-02T17:04:57.980Z",
+      "downloadUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+      "description": "A heart-warming and nostalgic high school romance story of a young boy's first love, filled with innocence, laughter, and sweet moments.",
+      "tags": "love, romance, school, sweet, youth",
+      "downloadCount": 15
+    },
+    {
+      "id": "vid-2",
+      "title": "In the forest",
+      "streamwishId": "9y7f2r9x1c8b",
+      "views": "643k views",
+      "duration": "30:15min",
+      "resolution": "1080p",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&auto=format&fit=crop&q=60",
+      "category": "Nature",
+      "addedAt": "2026-07-02T17:04:57.980Z",
+      "downloadUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+      "description": "Immersive nature walk video through deep green forests and beautiful sunny landscapes. Perfect for relaxation and calming the mind.",
+      "tags": "nature, green, forest, relax, beauty",
+      "downloadCount": 8
+    },
+    {
+      "id": "vid-3",
+      "title": "my friend and me",
+      "streamwishId": "5t6y7u8i9o0p",
+      "views": "780k views",
+      "duration": "15min",
+      "resolution": "360p",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=600&auto=format&fit=crop&q=60",
+      "category": "Friendship",
+      "addedAt": "2026-07-02T17:04:57.980Z",
+      "downloadUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+      "description": "A touching documentary about childhood best friends reunited after years, showcasing life journeys, sweet memories, and lasting bonds.",
+      "tags": "friendship, documentary, bond, memories, love",
+      "downloadCount": 22
+    },
+    {
+      "id": "vid-4",
+      "title": "byebye, hereis my uu",
+      "streamwishId": "7q1w2e3r4t5y",
+      "views": "25k views",
+      "duration": "1:28:35",
+      "resolution": "1080p",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=600&auto=format&fit=crop&q=60",
+      "category": "Drama",
+      "addedAt": "2026-07-02T17:04:57.980Z",
+      "downloadUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+      "description": "A dramatic visual art film about saying goodbye, let's cherish every single second together.",
+      "tags": "drama, goodbye, sad, artistic",
+      "downloadCount": 4
+    },
+    {
+      "id": "vid-5",
+      "title": "lovis is where",
+      "streamwishId": "1a2s3d4f5g6h",
+      "views": "9.0M views",
+      "duration": "49min",
+      "resolution": "480p",
+      "thumbnailUrl": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=600&auto=format&fit=crop&q=60",
+      "category": "Romance",
+      "addedAt": "2026-07-02T17:04:57.980Z",
+      "downloadUrl": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+      "description": "A short movie exploring how love is hidden in the smallest details of our daily lives.",
+      "tags": "love, romance, sweet, life",
+      "downloadCount": 39
+    }
+  ],
+  "users": [
+    {
+      "email": "tuntango79@gmail.com",
+      "name": "Tuntango Owner",
+      "registeredAt": "2026-07-02T17:04:57.980Z",
+      "lastActiveAt": "2026-07-02T17:04:57.980Z"
+    }
+  ],
+  "ads": {
+    "ownerEmail": "tuntango79@gmail.com",
+    "adminPin": "998877",
+    "adsterraCpm": 2.5,
+    "streamwishCpm": 1.2,
+    "customAdsCpm": 1.8,
+    "topBannerAd": {
+      "imageUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&auto=format&fit=crop&q=60",
+      "linkUrl": "https://mpt.com.mm",
+      "title": "MPT - Get a new 8GB pack! Dial *555# or use the MPT4U app to redeem.",
+      "enabled": true
+    },
+    "inlineAd": {
+      "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop&q=60",
+      "linkUrl": "https://google.com",
+      "title": "🔥 Special Inline Sponsor Ad (အမြဲပေါ်) - Click here to explore premium content!",
+      "enabled": true
+    },
+    "downloadAd": {
+      "imageUrl": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800&auto=format&fit=crop&q=60",
+      "linkUrl": "https://fastdownload.com",
+      "title": "⚡ Ultra Speed Premium Downloader - Ads will close in 5 seconds to initiate direct file auto-download",
+      "countdownSec": 5,
+      "enabled": true
+    },
+    "playAd": {
+      "imageUrl": "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&auto=format&fit=crop&q=60",
+      "linkUrl": "https://mpt.com.mm",
+      "title": "Play Pre-roll Ad (၅ စက္ကန့် စောင့်ပါ။) - Special Sponsor Premium Clip",
+      "countdownSec": 5,
+      "enabled": true
+    }
+  },
+  "categories": [
+    "Romance",
+    "Nature",
+    "Solo",
+    "Friendship",
+    "Drama",
+    "Action"
+  ]
+}
